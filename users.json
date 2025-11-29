@@ -1,0 +1,18 @@
+[
+  {
+    "id": 1764355502461,
+    "name": "solomon temesgen",
+    "email": "solimontemesgen@gmail.com",
+    "department": "Engineering",
+    "password": "St@22446688",
+    "createdAt": "2025-11-28T18:45:02.461Z"
+  },
+  {
+    "id": 1764400162424,
+    "name": "solomon",
+    "email": "joseph@gmail.com",
+    "department": "Software Engineering",
+    "password": "22446688",
+    "createdAt": "2025-11-29T07:09:22.424Z"
+  }
+]

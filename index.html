@@ -1,0 +1,480 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DEMBECHA STUDENTS WEBSITE - Share Your Innovation</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <span class="logo-icon">🎓</span>
+                <span class="logo-text">DEMBECHA STUDENTS</span>
+            </div>
+            <div class="nav-links" id="navLinks">
+                <a href="#home" class="nav-link active" data-page="home">Home</a>
+                <a href="#resources" class="nav-link" data-page="resources">Resources</a>
+                <a href="#wellness" class="nav-link" data-page="wellness">Wellness</a>
+                <a href="#my-department" class="nav-link" data-page="my-department">My Department</a>
+                <a href="#community" class="nav-link" data-page="community">Community</a>
+                <a href="#news" class="nav-link" data-page="news">News</a>
+            </div>
+            <div class="nav-actions">
+                <button class="btn-login" id="btnLogin">Login</button>
+                <button class="btn-signup" id="btnSignup">Sign Up</button>
+                <div class="user-menu hidden" id="userMenu">
+                    <span class="user-avatar" id="userAvatar">👤</span>
+                    <span class="user-name" id="userName"></span>
+                    <button class="btn-logout" id="btnLogout">Logout</button>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-background">
+            <div class="floating-shapes">
+                <div class="shape shape-1"></div>
+                <div class="shape shape-2"></div>
+                <div class="shape shape-3"></div>
+            </div>
+        </div>
+        <div class="hero-content">
+            <h1 class="hero-title">
+                <span class="gradient-text">Empowering Dembecha Students</span>
+                <br>Learn, Grow, Succeed Together
+            </h1>
+            <p class="hero-subtitle">Your complete platform for education, wellness, and community</p>
+            <div class="hero-stats">
+                <div class="stat-item">
+                    <div class="stat-icon">📚</div>
+                    <div class="stat-text">Study Resources</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-icon">🧘</div>
+                    <div class="stat-text">Mental Wellness</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-icon">🤝</div>
+                    <div class="stat-text">Community Support</div>
+                </div>
+            </div>
+            <button class="btn-hero" id="btnGetStarted">Get Started Free</button>
+        </div>
+    </section>
+
+    <!-- Resources Section -->
+    <section class="section" id="resources">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">📚 Share Resources with Your Department</h2>
+                <button class="btn-primary" id="btnShareResource">Share Resource</button>
+            </div>
+            <div class="resource-categories">
+                <button class="resource-tab active" data-category="all">All Resources</button>
+                <button class="resource-tab" data-category="notes">Study Notes</button>
+                <button class="resource-tab" data-category="books">Books & PDFs</button>
+                <button class="resource-tab" data-category="videos">Video Tutorials</button>
+                <button class="resource-tab" data-category="tools">Study Tools</button>
+            </div>
+            <div class="resources-grid" id="resourcesGrid">
+                <div class="loading">Login to access study resources</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Wellness Section -->
+    <section class="section section-wellness" id="wellness">
+        <div class="container">
+            <div class="wellness-header">
+                <h2 class="section-title">🧘 Mental Wellness Center</h2>
+                <p class="wellness-subtitle">Take care of your mental health - You matter!</p>
+            </div>
+            
+            <!-- Motivational Quote -->
+            <div class="quote-container">
+                <div class="quote-card" id="quoteCard">
+                    <div class="quote-icon">✨</div>
+                    <div class="quote-text" id="quoteText">Loading inspiration...</div>
+                    <div class="quote-author" id="quoteAuthor"></div>
+                    <button class="btn-new-quote" id="btnNewQuote">New Quote</button>
+                </div>
+            </div>
+
+            <!-- Psychology Books -->
+            <div class="wellness-books">
+                <h3 class="subsection-title">📚 Psychology Books - Read Online</h3>
+                <div class="books-grid" id="psychologyBooks">
+                    <div class="loading">Loading psychology books...</div>
+                </div>
+            </div>
+
+            <!-- Quick Wellness Tips -->
+            <div class="wellness-tips">
+                <h3 class="subsection-title">💡 Quick Wellness Tips</h3>
+                <div class="tips-grid">
+                    <div class="tip-card">
+                        <div class="tip-icon">🌅</div>
+                        <h4>Morning Routine</h4>
+                        <p>Start your day with 5 minutes of deep breathing</p>
+                    </div>
+                    <div class="tip-card">
+                        <div class="tip-icon">💧</div>
+                        <h4>Stay Hydrated</h4>
+                        <p>Drink water regularly to keep your mind sharp</p>
+                    </div>
+                    <div class="tip-card">
+                        <div class="tip-icon">🚶</div>
+                        <h4>Take Breaks</h4>
+                        <p>Walk for 10 minutes every 2 hours of study</p>
+                    </div>
+                    <div class="tip-card">
+                        <div class="tip-icon">😴</div>
+                        <h4>Sleep Well</h4>
+                        <p>Get 7-8 hours of quality sleep each night</p>
+                    </div>
+                    <div class="tip-card">
+                        <div class="tip-icon">🗣️</div>
+                        <h4>Talk It Out</h4>
+                        <p>Share your feelings with friends or counselors</p>
+                    </div>
+                    <div class="tip-card">
+                        <div class="tip-icon">📵</div>
+                        <h4>Digital Detox</h4>
+                        <p>Take breaks from screens and social media</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- My Department Section -->
+    <section class="section" id="my-department">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title" id="departmentTitle">📚 My Department Ideas</h2>
+                <button class="btn-primary" id="btnShareDeptIdea">Share Department Idea</button>
+            </div>
+            <div class="department-info" id="departmentInfo">
+                <p>Login to see ideas from your department</p>
+            </div>
+            <div class="ideas-grid" id="deptIdeasGrid">
+                <div class="loading">Login to view department ideas</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Community Section -->
+    <section class="section section-alt" id="community">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">💡 Tell Your Idea for All Dembecha Students</h2>
+                <button class="btn-primary" id="btnShareCommonIdea">Share Your Idea</button>
+            </div>
+            <div class="filter-tabs">
+                <button class="filter-tab active" data-dept="all">All Departments</button>
+                <button class="filter-tab" data-dept="Computer Science">Computer Science</button>
+                <button class="filter-tab" data-dept="Engineering">Engineering</button>
+                <button class="filter-tab" data-dept="Business">Business</button>
+                <button class="filter-tab" data-dept="Medicine">Medicine</button>
+                <button class="filter-tab" data-dept="Agriculture">Agriculture</button>
+                <button class="filter-tab" data-dept="Education">Education</button>
+            </div>
+            <div class="ideas-grid" id="allIdeasGrid">
+                <div class="loading">Loading all ideas...</div>
+            </div>
+        </div>
+    </section>
+
+
+
+    <!-- News Section -->
+    <section class="section" id="news">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">📰 Latest News</h2>
+                <button class="btn-primary" id="btnRefreshNews">Refresh</button>
+            </div>
+            <div class="news-grid" id="newsGrid">
+                <div class="loading">Loading latest news...</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Login Modal -->
+    <div class="modal hidden" id="loginModal">
+        <div class="modal-overlay" id="loginOverlay"></div>
+        <div class="modal-content">
+            <button class="modal-close" id="closeLogin">&times;</button>
+            <h2 class="modal-title">Welcome Back!</h2>
+            <form id="loginForm">
+                <div class="form-group">
+                    <label>Email</label>
+                    <input type="email" id="loginEmail" required placeholder="your@email.com">
+                </div>
+                <div class="form-group">
+                    <label>Password</label>
+                    <div class="password-input-wrapper">
+                        <input type="password" id="loginPassword" required placeholder="••••••••">
+                        <button type="button" class="toggle-password" id="toggleLoginPassword">
+                            <span class="eye-icon">👁️</span>
+                        </button>
+                    </div>
+                </div>
+                <div class="forgot-password-link">
+                    <a href="#" id="forgotPasswordLink">Forgot Password?</a>
+                </div>
+                <button type="submit" class="btn-submit">Login</button>
+            </form>
+        </div>
+    </div>
+
+    <!-- Signup Modal -->
+    <div class="modal hidden" id="signupModal">
+        <div class="modal-overlay" id="signupOverlay"></div>
+        <div class="modal-content">
+            <button class="modal-close" id="closeSignup">&times;</button>
+            <h2 class="modal-title">Join Dembecha Students</h2>
+            <form id="signupForm">
+                <div class="form-group">
+                    <label>Profile Photo (optional)</label>
+                    <div class="photo-upload-container">
+                        <div class="photo-preview" id="signupPhotoPreview">
+                            <span class="photo-placeholder">📷</span>
+                        </div>
+                        <input type="file" id="signupPhoto" accept="image/*" class="photo-input">
+                        <label for="signupPhoto" class="photo-upload-btn">Choose Photo</label>
+                    </div>
+                    <small>Upload your profile picture (Max 2MB)</small>
+                </div>
+                <div class="form-group">
+                    <label>Full Name</label>
+                    <input type="text" id="signupName" required placeholder="John Doe">
+                </div>
+                <div class="form-group">
+                    <label>Email</label>
+                    <input type="email" id="signupEmail" required placeholder="your@email.com">
+                </div>
+                <div class="form-group">
+                    <label>Department</label>
+                    <select id="signupDepartment" required>
+                        <option value="">Select your department</option>
+                        <optgroup label="Business & Economics">
+                            <option value="Accounting">Accounting</option>
+                            <option value="Management">Management</option>
+                            <option value="Finance">Finance</option>
+                            <option value="Marketing">Marketing</option>
+                            <option value="Public Administration">Public Administration</option>
+                        </optgroup>
+                        <optgroup label="Social Sciences">
+                            <option value="Sociology">Sociology</option>
+                            <option value="Psychology">Psychology</option>
+                            <option value="History and Heritage Management">History and Heritage Management</option>
+                            <option value="Political Science and International Relations">Political Science and International Relations</option>
+                            <option value="Geography and Environmental Studies">Geography and Environmental Studies</option>
+                        </optgroup>
+                        <optgroup label="Natural Sciences">
+                            <option value="Biology">Biology</option>
+                            <option value="Chemistry">Chemistry</option>
+                            <option value="Physics">Physics</option>
+                            <option value="Mathematics">Mathematics</option>
+                        </optgroup>
+                        <optgroup label="Engineering">
+                            <option value="Civil Engineering">Civil Engineering</option>
+                            <option value="Electrical Engineering">Electrical Engineering</option>
+                            <option value="Mechanical Engineering">Mechanical Engineering</option>
+                            <option value="Electrical and Computer Engineering">Electrical and Computer Engineering</option>
+                            <option value="Computer Engineering">Computer Engineering</option>
+                        </optgroup>
+                        <optgroup label="Health Sciences">
+                            <option value="Medicine">Medicine</option>
+                            <option value="Nursing">Nursing</option>
+                            <option value="Public Health">Public Health</option>
+                            <option value="Pharmacy">Pharmacy</option>
+                            <option value="Anesthesia">Anesthesia</option>
+                            <option value="Medical Laboratory Sciences">Medical Laboratory Sciences</option>
+                        </optgroup>
+                        <optgroup label="Information Technology">
+                            <option value="Software Engineering">Software Engineering</option>
+                            <option value="Information Systems">Information Systems</option>
+                            <option value="Information Technology">Information Technology</option>
+                        </optgroup>
+                        <optgroup label="Other">
+                            <option value="Environmental Science">Environmental Science</option>
+                            <option value="Other">Other</option>
+                        </optgroup>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label>Password</label>
+                    <div class="password-input-wrapper">
+                        <input type="password" id="signupPassword" required placeholder="••••••••">
+                        <button type="button" class="toggle-password" id="toggleSignupPassword">
+                            <span class="eye-icon">👁️</span>
+                        </button>
+                    </div>
+                </div>
+                <button type="submit" class="btn-submit">Create Account</button>
+            </form>
+        </div>
+    </div>
+
+    <!-- Share Department Idea Modal -->
+    <div class="modal hidden" id="deptIdeaModal">
+        <div class="modal-overlay" id="deptIdeaOverlay"></div>
+        <div class="modal-content">
+            <button class="modal-close" id="closeDeptIdea">&times;</button>
+            <h2 class="modal-title">Share Department Idea</h2>
+            <p class="modal-subtitle">This will be visible only to your department</p>
+            <form id="deptIdeaForm">
+                <div class="form-group">
+                    <label>Idea Title</label>
+                    <input type="text" id="deptIdeaTitle" required placeholder="Your brilliant idea...">
+                </div>
+                <div class="form-group">
+                    <label>Description</label>
+                    <textarea id="deptIdeaDescription" required placeholder="Describe your idea in detail..." rows="5"></textarea>
+                </div>
+                <div class="form-group">
+                    <label>Category</label>
+                    <select id="deptIdeaCategory" required>
+                        <option value="">Select category</option>
+                        <option value="Project">Project Idea</option>
+                        <option value="Research">Research</option>
+                        <option value="Study Group">Study Group</option>
+                        <option value="Event">Event/Activity</option>
+                        <option value="Resource">Resource Sharing</option>
+                        <option value="Question">Question/Help</option>
+                        <option value="Other">Other</option>
+                    </select>
+                </div>
+                <button type="submit" class="btn-submit">Share with Department</button>
+            </form>
+        </div>
+    </div>
+
+    <!-- Forgot Password Modal -->
+    <div class="modal hidden" id="forgotPasswordModal">
+        <div class="modal-overlay" id="forgotPasswordOverlay"></div>
+        <div class="modal-content">
+            <button class="modal-close" id="closeForgotPassword">&times;</button>
+            <h2 class="modal-title">Reset Password</h2>
+            <p class="modal-subtitle">Enter your email to receive password reset instructions</p>
+            <form id="forgotPasswordForm">
+                <div class="form-group">
+                    <label>Email Address</label>
+                    <input type="email" id="forgotEmail" required placeholder="your@email.com">
+                </div>
+                <button type="submit" class="btn-submit">Send Reset Link</button>
+            </form>
+            <div id="resetMessage" class="reset-message hidden"></div>
+        </div>
+    </div>
+
+    <!-- Share Resource Modal -->
+    <div class="modal hidden" id="resourceModal">
+        <div class="modal-overlay" id="resourceOverlay"></div>
+        <div class="modal-content">
+            <button class="modal-close" id="closeResource">&times;</button>
+            <h2 class="modal-title">Share Resource with Your Department</h2>
+            <p class="modal-subtitle">Upload or link resources for your department colleagues</p>
+            <form id="resourceForm">
+                <div class="form-group">
+                    <label>Resource Title</label>
+                    <input type="text" id="resourceTitle" required placeholder="e.g., Calculus Notes Chapter 5">
+                </div>
+                <div class="form-group">
+                    <label>Description</label>
+                    <textarea id="resourceDescription" required placeholder="Describe the resource..." rows="3"></textarea>
+                </div>
+                <div class="form-group">
+                    <label>Resource Type</label>
+                    <select id="resourceType" required>
+                        <option value="">Select type</option>
+                        <option value="notes">Study Notes</option>
+                        <option value="books">Books & PDFs</option>
+                        <option value="videos">Video Tutorial</option>
+                        <option value="presentation">Presentation</option>
+                        <option value="assignment">Assignment/Exercise</option>
+                        <option value="tools">Study Tool/App</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label>Upload File (optional)</label>
+                    <input type="file" id="resourceFile" accept=".pdf,.doc,.docx,.ppt,.pptx,.txt,.zip">
+                    <small>Max 10MB - PDF, DOC, PPT, TXT, ZIP</small>
+                </div>
+                <div class="form-group">
+                    <label>Or Link/URL (optional)</label>
+                    <input type="url" id="resourceLink" placeholder="https://...">
+                </div>
+                <button type="submit" class="btn-submit">Share with Department</button>
+            </form>
+        </div>
+    </div>
+
+    <!-- Share Common Idea Modal -->
+    <div class="modal hidden" id="commonIdeaModal">
+        <div class="modal-overlay" id="commonIdeaOverlay"></div>
+        <div class="modal-content">
+            <button class="modal-close" id="closeCommonIdea">&times;</button>
+            <h2 class="modal-title">Tell Your Idea for All Dembecha Students</h2>
+            <p class="modal-subtitle">Share your innovative ideas with the entire Dembecha community</p>
+            <form id="commonIdeaForm">
+                <div class="form-group">
+                    <label>Idea Title</label>
+                    <input type="text" id="commonIdeaTitle" required placeholder="Your brilliant idea...">
+                </div>
+                <div class="form-group">
+                    <label>Description</label>
+                    <textarea id="commonIdeaDescription" required placeholder="Describe your idea in detail..." rows="5"></textarea>
+                </div>
+                <div class="form-group">
+                    <label>Category</label>
+                    <select id="commonIdeaCategory" required>
+                        <option value="">Select category</option>
+                        <option value="Innovation">Innovation</option>
+                        <option value="Campus Life">Campus Life</option>
+                        <option value="Social">Social Initiative</option>
+                        <option value="Environment">Environment</option>
+                        <option value="Technology">Technology</option>
+                        <option value="Business">Business Idea</option>
+                        <option value="Community">Community Service</option>
+                        <option value="Other">Other</option>
+                    </select>
+                </div>
+                <button type="submit" class="btn-submit">Share with Everyone</button>
+            </form>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-logo">
+                <span class="logo-icon">🎓</span>
+                <span class="logo-text">DEMBECHA STUDENTS</span>
+            </div>
+            <p class="footer-tagline">Empowering students to share ideas and shape the future</p>
+            <div class="footer-links">
+                <a href="#home">Home</a>
+                <a href="#resources">Resources</a>
+                <a href="#wellness">Wellness</a>
+                <a href="#my-department">My Department</a>
+                <a href="#community">Community</a>
+                <a href="#news">News</a>
+            </div>
+            <div class="footer-developer">
+                <p>Developed with ❤️ by <strong>Solomon Temesgen</strong></p>
+                <p class="footer-year">© 2025 Dembecha Students Website. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

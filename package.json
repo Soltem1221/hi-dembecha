@@ -1,0 +1,13 @@
+{
+  "name": "dembecha-students-website",
+  "version": "1.0.0",
+  "description": "Dembecha Students Website - Share ideas, jokes, and tech news",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "cors": "^2.8.5"
+  }
+}
